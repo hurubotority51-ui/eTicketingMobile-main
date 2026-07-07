@@ -1,0 +1,9 @@
+Program 'flutter.bat' failed to run: Access is deniedAt line:1 char:48
++ ... obile-main; & C:\flutter\bin\flutter.bat run -d web-server --web-host ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.
+At line:1 char:48
++ ... obile-main; & C:\flutter\bin\flutter.bat run -d web-server --web-host ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ResourceUnavailable: (:) [], ApplicationFailedException
+    + FullyQualifiedErrorId : NativeCommandFailed
+ 
